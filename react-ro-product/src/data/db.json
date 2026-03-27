@@ -1,0 +1,41 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "product": "Laptops",
+      "price": 1000,
+      "category": "Electronics"
+    },
+    {
+      "id": "2",
+      "product": "Wireless Headphones",
+      "price": 150,
+      "category": "Electronics"
+    },
+    {
+      "id": "3",
+      "product": "Mechanical Keyboard",
+      "price": 80,
+      "category": "Accessories"
+    },
+    {
+      "id": "4",
+      "product": "Ergonomic Chair",
+      "price": 300,
+      "category": "Furniture"
+    },
+    {
+      "id": "5",
+      "product": "Smart Watch",
+      "price": 250,
+      "category": "Electronics"
+    },
+    {
+      "product": "Fan",
+      "price": 120,
+      "category": "Home",
+      "id": "oTOlqrjMT-M"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
